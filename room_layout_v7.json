@@ -1,0 +1,303 @@
+{
+  "einkauf": {
+    "name": "Einkauf",
+    "people": [
+      {
+        "id": "kaya",
+        "name": "Frau Kaya",
+        "x": 300,
+        "y": 548,
+        "approach": {
+          "x": 470,
+          "y": 735
+        }
+      },
+      {
+        "id": "roth",
+        "name": "Herr Roth",
+        "x": 630,
+        "y": 212,
+        "approach": {
+          "x": 620,
+          "y": 585
+        }
+      },
+      {
+        "id": "neumann",
+        "name": "Frau Neumann",
+        "x": 1100,
+        "y": 250,
+        "approach": {
+          "x": 1125,
+          "y": 585
+        }
+      },
+      {
+        "id": "jule",
+        "name": "Herr Brandt",
+        "x": 1340,
+        "y": 195,
+        "approach": {
+          "x": 1240,
+          "y": 565
+        }
+      }
+    ],
+    "objects": [
+      {
+        "name": "Lieferantenvergleich",
+        "x": 805,
+        "y": 215
+      },
+      {
+        "name": "Bestandsplanung",
+        "x": 1350,
+        "y": 760
+      }
+    ]
+  },
+  "vertrieb": {
+    "name": "Vertrieb",
+    "people": [
+      {
+        "id": "v-stern",
+        "name": "Frau Stern",
+        "x": 265,
+        "y": 542,
+        "portrait": "assets/vertrieb-portrait-1.png",
+        "approach": {
+          "x": 510,
+          "y": 678
+        }
+      },
+      {
+        "id": "v-berger",
+        "name": "Herr Berger",
+        "x": 625,
+        "y": 442,
+        "portrait": "assets/vertrieb-portrait-2.png",
+        "approach": {
+          "x": 640,
+          "y": 615
+        }
+      },
+      {
+        "id": "v-weiss",
+        "name": "Frau Weiß",
+        "x": 1250,
+        "y": 492,
+        "portrait": "assets/vertrieb-portrait-3.png",
+        "approach": {
+          "x": 1000,
+          "y": 682
+        }
+      },
+      {
+        "id": "v-linde",
+        "name": "Herr Linde",
+        "x": 1430,
+        "y": 349,
+        "portrait": "assets/vertrieb-portrait-4.png",
+        "approach": {
+          "x": 1015,
+          "y": 600
+        }
+      }
+    ],
+    "objects": [
+      {
+        "name": "Auftragsbriefing",
+        "x": 1055,
+        "y": 694
+      },
+      {
+        "name": "Reklamationsnotiz",
+        "x": 1110,
+        "y": 345
+      }
+    ]
+  },
+  "personal": {
+    "name": "Personal",
+    "people": [
+      {
+        "id": "p-hoff",
+        "name": "Frau Hoffmann",
+        "x": 280,
+        "y": 546,
+        "portrait": "assets/personal-portrait-1.png",
+        "approach": {
+          "x": 485,
+          "y": 708
+        }
+      },
+      {
+        "id": "p-ylmaz",
+        "name": "Herr Yilmaz",
+        "x": 560,
+        "y": 342,
+        "portrait": "assets/personal-portrait-2.png",
+        "approach": {
+          "x": 615,
+          "y": 555
+        }
+      },
+      {
+        "id": "p-fischer",
+        "name": "Frau Fischer",
+        "x": 995,
+        "y": 656,
+        "portrait": "assets/personal-portrait-3.png",
+        "approach": {
+          "x": 920,
+          "y": 785
+        }
+      },
+      {
+        "id": "p-otto",
+        "name": "Herr Otto",
+        "x": 1340,
+        "y": 488,
+        "portrait": "assets/personal-portrait-4.png",
+        "approach": {
+          "x": 1005,
+          "y": 615
+        }
+      }
+    ],
+    "objects": [
+      {
+        "name": "Teamübersicht",
+        "x": 930,
+        "y": 430
+      },
+      {
+        "name": "Weiterbildungsplan",
+        "x": 1230,
+        "y": 425
+      }
+    ]
+  },
+  "buchhaltung": {
+    "name": "Buchhaltung",
+    "people": [
+      {
+        "id": "b-koch",
+        "name": "Frau Koch",
+        "x": 300,
+        "y": 575,
+        "portrait": "assets/buchhaltung-portrait-1.png",
+        "approach": {
+          "x": 493,
+          "y": 715
+        }
+      },
+      {
+        "id": "b-reuter",
+        "name": "Herr Reuter",
+        "x": 610,
+        "y": 500,
+        "portrait": "assets/buchhaltung-portrait-2.png",
+        "approach": {
+          "x": 650,
+          "y": 735
+        }
+      },
+      {
+        "id": "b-nguyen",
+        "name": "Frau Nguyen",
+        "x": 1120,
+        "y": 645,
+        "portrait": "assets/buchhaltung-portrait-3.png",
+        "approach": {
+          "x": 950,
+          "y": 765
+        }
+      },
+      {
+        "id": "b-sommer",
+        "name": "Herr Sommer",
+        "x": 1415,
+        "y": 466,
+        "portrait": "assets/buchhaltung-portrait-4.png",
+        "approach": {
+          "x": 1005,
+          "y": 635
+        }
+      }
+    ],
+    "objects": [
+      {
+        "name": "Rechnungsmappe",
+        "x": 715,
+        "y": 680
+      },
+      {
+        "name": "Liquiditätsübersicht",
+        "x": 1140,
+        "y": 355
+      }
+    ]
+  },
+  "produktion": {
+    "name": "Produktion & Qualität",
+    "people": [
+      {
+        "id": "q-meier",
+        "name": "Frau Meier",
+        "x": 288,
+        "y": 601,
+        "portrait": "assets/produktion-portrait-1.png",
+        "approach": {
+          "x": 488,
+          "y": 712
+        }
+      },
+      {
+        "id": "q-lehmann",
+        "name": "Herr Lehmann",
+        "x": 660,
+        "y": 400,
+        "portrait": "assets/produktion-portrait-2.png",
+        "approach": {
+          "x": 658,
+          "y": 616
+        }
+      },
+      {
+        "id": "q-brandt",
+        "name": "Frau Brandt",
+        "x": 1100,
+        "y": 532,
+        "portrait": "assets/produktion-portrait-3.png",
+        "approach": {
+          "x": 962,
+          "y": 725
+        }
+      },
+      {
+        "id": "q-krause",
+        "name": "Herr Krause",
+        "x": 1390,
+        "y": 570,
+        "portrait": "assets/produktion-portrait-4.png",
+        "approach": {
+          "x": 1015,
+          "y": 760
+        }
+      }
+    ],
+    "objects": [
+      {
+        "name": "Produktionsplan",
+        "x": 555,
+        "y": 540
+      },
+      {
+        "name": "Prüfprotokoll",
+        "x": 1315,
+        "y": 430
+      }
+    ]
+  }
+}

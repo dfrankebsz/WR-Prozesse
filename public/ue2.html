@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141a35"><meta name="description" content="CampusPrint UE 2 – Geschäftsprozesse im Einkauf spielerisch durchlaufen und als BPMN modellieren">
+<title>CampusPrint | WR UE 2 · Einkauf</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="ue2.css">
+</head><body class="ue2-page">
+<div id="ue2App">
+<header class="site-header ue2-header">
+  <div class="brand"><span class="brand-logo" aria-hidden="true">CP</span><div><strong>CAMPUS<span>PRINT</span></strong><small>WR · GESCHÄFTSPROZESSE · UE 2</small></div></div>
+  <div class="header-actions"><a class="subtle-btn ue2-back-link" href="index.html">← UE 1</a><button type="button" class="subtle-btn" id="ue2HelpBtn">? Anleitung</button><button type="button" class="subtle-btn" id="ue2AccountBtn">◎ Profil</button></div>
+</header>
+<section class="ue2-hero">
+  <div><span class="ue2-kicker">PILOTABTEILUNG · EINKAUF</span><h1>Mission: Die Lieferung muss stimmen.</h1><p>Erkunden Sie das Einkaufsbüro. Prüfen Sie Materialien, bearbeiten Sie Bestellungen und machen Sie die Geschäftsprozesse als BPMN sichtbar.</p></div>
+  <div class="ue2-hero-progress"><strong id="ue2MilestoneNum">0 / 5</strong><span>Etappen geschafft</span><div class="ue2-meter"><div id="ue2MilestoneBar"></div></div><small id="ue2Xp">0 Prozesspunkte</small></div>
+</section>
+<main class="ue2-layout">
+<section class="ue2-game">
+ <div class="ue2-game-top"><div class="ue2-phase-pill"><span class="ue2-led"></span><span id="ue2PhaseLabel">Wissenscheck · UE 1</span></div><div class="ue2-game-top-right"><span id="ue2RoomHint">EINKAUF</span><button type="button" id="ue2PositionBtn" class="ue2-minibtn">↺ Spielfigur</button></div></div>
+ <div class="ue2-scene" id="ue2Scene"><canvas id="ue2Canvas" role="img" aria-label="Fotorealistisches Einkaufsbüro mit interaktiven Stationen und beweglicher CampusPrint-Spielfigur"></canvas>
+  <div class="ue2-intro" id="ue2Intro"><span class="ue2-intro-icon" aria-hidden="true">✦</span><span class="ue2-kicker">CAMPUSPRINT · AUFTRAG EINGEGANGEN</span><strong>Willkommen in der Einkaufsabteilung!</strong><p>Starten Sie mit fünf Fragen zum letzten Unterricht. Danach besuchen Sie die Arbeitsstationen im Büro und erleben zwei echte Geschäftsprozesse.</p><button class="primary-btn" id="ue2StartBtn">Mission starten →</button></div>
+  <div class="ue2-pad" id="ue2Pad" aria-label="Touch-Steuerung"><div class="ue2-pad-arrows"><button type="button" data-u2dir="up" aria-label="Nach oben">▲</button><div><button type="button" data-u2dir="left" aria-label="Nach links">◀</button><button type="button" data-u2dir="down" aria-label="Nach unten">▼</button><button type="button" data-u2dir="right" aria-label="Nach rechts">▶</button></div></div><button type="button" class="ue2-action" id="ue2ActionBtn">AKTION</button></div>
+ </div>
+ <div class="ue2-scene-foot"><span>⌨ WASD / Pfeile: laufen · E: interagieren</span><span>☝ Klick / Touch: Station auswählen oder bewegen</span></div>
+ <div class="ue2-live-card"><div><span class="ue2-card-eyebrow">NÄCHSTER SCHRITT</span><h2 id="ue2CurrentHeading">Wissenscheck</h2><p id="ue2CurrentText">Wiederholen Sie die Aufgaben und Ziele des Einkaufs.</p></div><button type="button" class="primary-btn" id="ue2ContinueBtn">Zur Station →</button></div>
+ <div class="ue2-teacher-note"><span aria-hidden="true">✎</span><p><strong>Papier statt Bildschirm:</strong> Den zweiten Geschäftsprozess zeichnen Sie zunächst vollständig selbst als BPMN auf Papier. Die Lösung wird im Spiel nicht angezeigt.</p></div>
+</section>
+<aside class="ue2-side">
+ <section class="ue2-side-panel"><div class="ue2-side-heading"><span>IHRE LERNROUTE</span><strong id="ue2StepRatio">0 / 5</strong></div><div id="ue2Route" class="ue2-route"></div></section>
+ <section class="ue2-side-panel ue2-note-panel"><div class="ue2-side-heading"><span>MEIN PROZESS-NOTIZBLOCK</span><span>▣</span></div><p>Die Prozesschronik hält fest, was Sie tatsächlich durchgeführt haben. Nach dem anspruchsvollen Prozess dient sie als Gedächtnisstütze für Ihre Zeichnung.</p><button type="button" class="ue2-quiet-btn" id="ue2ChronicleBtn">Prozesschronik ansehen</button></section>
+ <section class="ue2-side-panel"><div class="ue2-side-heading"><span>SPEICHERSTAND</span><span>☁</span></div><p id="ue2SyncStatus">Gastmodus · Fortschritt lokal gespeichert</p><button type="button" class="ue2-quiet-btn" id="ue2AccountSideBtn">Anmelden / Fortschritt sichern</button></section>
+ <section class="ue2-side-panel ue2-score-panel"><div class="ue2-side-heading"><span>MISSIONEN & ABZEICHEN</span><span>✦</span></div><div id="ue2Badges" class="ue2-badges"></div></section>
+</aside>
+</main>
+<footer class="ue2-footer">CampusPrint · WR UE 2 · Einkauf (Pilotversion) · Fallwerte nach UE-2-Unterrichtsmaterial · Quiz und Geschäftsprozesse vollständig lokal spielbar · Cloudspeicherung über bestehende Netlify-Funktionen.</footer>
+</div>
+<div class="ue2-overlay hidden" id="ue2Overlay" aria-hidden="true"><section class="ue2-dialog" role="dialog" aria-modal="true" aria-labelledby="ue2DialogTitle"><button type="button" class="ue2-dialog-close" id="ue2DialogClose" aria-label="Fenster schließen">×</button><div id="ue2DialogBody"></div></section></div>
+<div id="ue2Toast" class="ue2-toast" role="status" aria-live="polite"></div>
+<script type="module" src="ue2-app.js"></script>
+</body></html>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3435" height="770" viewBox="0 0 3435 770">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#20334e"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><text x="70" y="58" font-size="26" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">E2 | BPMN-STRUKTURHILFE: Tätigkeiten zuordnen</text>
+<rect x="60" y="105" width="3325" height="690" fill="#f9fbff" stroke="#285a91" stroke-width="3"/>
+<text x="82" y="450.0" font-size="17" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50" transform="rotate(-90 82 450.0)" text-anchor="middle">CampusPrint</text>
+<rect x="115" y="105" width="3270" height="690" fill="#ffffff" stroke="#cdd8e5"/>
+<text x="142" y="450.0" font-size="16" font-family="DejaVu Sans" font-weight="bold" fill="#285a91" transform="rotate(-90 142 450.0)" text-anchor="middle">Einkauf</text>
+<polyline points="285,450 360,450 360,450 436,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="498,450 540,450 540,450 582,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="766,450 808,450 808,450 850,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="912,450 954,450 954,569 996,569" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="958" y="427" width="52" height="21" fill="#ffffff" opacity=".92"/>
+<text x="961" y="442" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Nein</text>
+<polyline points="1088,602 1088,720 467,720 467,483" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="912,450 954,450 954,450 996,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="958" y="424" width="32" height="21" fill="#ffffff" opacity=".92"/>
+<text x="961" y="439" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Ja</text>
+<polyline points="1180,450 1191,450 1191,450 1203,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="1387,450 1429,450 1429,450 1471,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="1533,450 1575,450 1575,450 1617,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="1801,450 1843,450 1843,450 1885,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="1947,450 1989,450 1989,569 2031,569" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="1993" y="427" width="52" height="21" fill="#ffffff" opacity=".92"/>
+<text x="1996" y="442" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Nein</text>
+<polyline points="2123,602 2123,695 1502,695 1502,483" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="1947,450 1989,450 1989,450 2031,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="1993" y="424" width="32" height="21" fill="#ffffff" opacity=".92"/>
+<text x="1996" y="439" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Ja</text>
+<polyline points="2215,450 2226,450 2226,450 2238,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="2422,450 2464,450 2464,450 2506,450" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="2568,450 2610,450 2610,331 2652,331" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="2614" y="308" width="32" height="21" fill="#ffffff" opacity=".92"/>
+<text x="2617" y="323" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Ja</text>
+<polyline points="2836,331 2984,331 2984,331 3133,331" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="2568,450 2640,450 2640,569 2713,569" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="2644" y="427" width="52" height="21" fill="#ffffff" opacity=".92"/>
+<text x="2647" y="442" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Nein</text>
+<polyline points="2775,569 2817,569 2817,569 2859,569" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="2821" y="543" width="32" height="21" fill="#ffffff" opacity=".92"/>
+<text x="2824" y="558" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Ja</text>
+<polyline points="2951,602 2951,720 1502,720 1502,483" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<polyline points="2775,569 2817,569 2817,688 2859,688" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="2821" y="546" width="52" height="21" fill="#ffffff" opacity=".92"/>
+<text x="2824" y="561" font-size="15" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Nein</text>
+<polyline points="3043,688 3088,688 3088,688 3133,688" fill="none" stroke="#20334e" stroke-width="2.3" marker-end="url(#arr)"/>
+<circle cx="260.0" cy="450.0" r="25" fill="#ecf7ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="260.0" y="497" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Bedarf freigegeben</text>
+<polygon points="467.0,419 498,450.0 467.0,481 436,450.0" fill="#fff2d6" stroke="#a67a2e" stroke-width="3"/>
+<text x="467.0" y="463.0" text-anchor="middle" font-size="37" font-family="DejaVu Sans" font-weight="bold" fill="#a67a2e">X</text>
+<rect x="582" y="413" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="674.0" y="450" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 01</text>
+<polygon points="881.0,419 912,450.0 881.0,481 850,450.0" fill="#fff2d6" stroke="#a67a2e" stroke-width="3"/>
+<text x="881.0" y="463.0" text-anchor="middle" font-size="37" font-family="DejaVu Sans" font-weight="bold" fill="#a67a2e">X</text>
+<text x="896.0" y="503" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Angebot geeignet?</text>
+<rect x="996" y="532" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="1088.0" y="558" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 02</text>
+<text x="1088.0" y="580" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50"></text>
+<rect x="996" y="413" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="1088.0" y="450" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 03</text>
+<rect x="1203" y="413" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="1295.0" y="450" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 04</text>
+<polygon points="1502.0,419 1533,450.0 1502.0,481 1471,450.0" fill="#fff2d6" stroke="#a67a2e" stroke-width="3"/>
+<text x="1502.0" y="463.0" text-anchor="middle" font-size="37" font-family="DejaVu Sans" font-weight="bold" fill="#a67a2e">X</text>
+<rect x="1617" y="413" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="1709.0" y="450" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 05</text>
+<polygon points="1916.0,419 1947,450.0 1916.0,481 1885,450.0" fill="#fff2d6" stroke="#a67a2e" stroke-width="3"/>
+<text x="1916.0" y="463.0" text-anchor="middle" font-size="37" font-family="DejaVu Sans" font-weight="bold" fill="#a67a2e">X</text>
+<text x="1931.0" y="503" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Angaben korrekt?</text>
+<rect x="2031" y="532" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="2123.0" y="569" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 06</text>
+<rect x="2031" y="413" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="2123.0" y="439" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 07</text>
+<text x="2123.0" y="461" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50"></text>
+<rect x="2238" y="413" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="2330.0" y="439" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 08</text>
+<text x="2330.0" y="461" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50"></text>
+<polygon points="2537.0,419 2568,450.0 2537.0,481 2506,450.0" fill="#fff2d6" stroke="#a67a2e" stroke-width="3"/>
+<text x="2537.0" y="463.0" text-anchor="middle" font-size="37" font-family="DejaVu Sans" font-weight="bold" fill="#a67a2e">X</text>
+<text x="2552.0" y="503" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Liefertermin passend?</text>
+<rect x="2652" y="294" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="2744.0" y="320" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 09</text>
+<text x="2744.0" y="342" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50"></text>
+<polygon points="2744.0,538 2775,569.0 2744.0,600 2713,569.0" fill="#fff2d6" stroke="#a67a2e" stroke-width="3"/>
+<text x="2744.0" y="582.0" text-anchor="middle" font-size="37" font-family="DejaVu Sans" font-weight="bold" fill="#a67a2e">X</text>
+<text x="2759.0" y="622" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Alternative verfügbar?</text>
+<rect x="2859" y="532" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="2951.0" y="569" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 10</text>
+<rect x="2859" y="651" rx="12" width="184" height="74" fill="#f3f8ff" stroke="#285a91" stroke-width="2.5"/>
+<text x="2951.0" y="677" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50">Tätigkeit 11</text>
+<text x="2951.0" y="699" text-anchor="middle" font-size="14" font-family="DejaVu Sans" fill="#1a2e50"></text>
+<circle cx="3158.0" cy="331.0" r="25" fill="#fff2f3" stroke="#a9434e" stroke-width="5"/>
+<text x="3158.0" y="378" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Bestellung bestätigt</text>
+<circle cx="3158.0" cy="688.0" r="25" fill="#fff2f3" stroke="#a9434e" stroke-width="5"/>
+<text x="3158.0" y="735" text-anchor="middle" font-size="12" font-family="DejaVu Sans" font-weight="bold" fill="#1a2e50">Klärfall offen</text>
+</svg>
