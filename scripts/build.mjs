@@ -1,5 +1,10 @@
-import { cp, mkdir, rm } from 'node:fs/promises';
-await rm('dist',{recursive:true,force:true});
-await mkdir('dist',{recursive:true});
-await cp('public','dist',{recursive:true});
-console.log('Built static game into dist/');
+import {cp, mkdir, readdir, rm, stat} from 'node:fs/promises';
+import path from 'node:path';
+const root=process.cwd();
+const src=path.join(root,'public');
+if(!(await stat(src).catch(()=>false))) throw Error('public/ fehlt');
+const dist=path.join(root,'dist');
+await rm(dist,{recursive:true,force:true});
+await mkdir(dist,{recursive:true});
+await cp(src,dist,{recursive:true});
+console.log('Build fertig: public/ → dist/');
